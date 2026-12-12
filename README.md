@@ -1,8 +1,8 @@
 # 🏮 Emberwick — Lantern Keeper of the Drowned Hedge Maze
 
-[![make.fun bounty](https://img.shields.io/badge/make.fun-best--maze--game-gold)](https://make.fun/bounty/best-maze-game-20261212-1200)
-[![play offline](https://img.shields.io/badge/play-offline%20in%20Chrome-green)](#play)
-[![license MIT](https://img.shields.io/badge/license-MIT-blue)](LICENSE)
+[![make.fun · best-maze-game-20261212-1200](https://make.fun/badge/best-maze-game-20261212-1200.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![rank](https://make.fun/badge/best-maze-game-20261212-1200/xexdartono-prog/makefun-best-maze-game-20261212-1200/rank.svg)](https://make.fun/bounty/best-maze-game-20261212-1200/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
+[![reward](https://make.fun/badge/best-maze-game-20261212-1200/xexdartono-prog/makefun-best-maze-game-20261212-1200/reward.svg)](https://make.fun/bounty/best-maze-game-20261212-1200?utm_source=github&utm_medium=readme&utm_campaign=best-maze-game-20261212-1200)
 
 A complete, original maze game that plays offline in a desktop browser from
 its own static files — no network, no assets, every hedge, wraith and sound
